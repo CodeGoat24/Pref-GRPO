@@ -52,7 +52,6 @@ Please leave us a star if you find this work helpful.
 - **KIST** | [CMO: Correlation-Weighted Multi-Reward Optimization for Compositional Generation](https://arxiv.org/abs/2603.18528) (ECCV 2026)
 - **Alibaba, CASIA** | [Voting with the Graph: Stable RLAIF via Topological Consistency Maximization](https://arxiv.org/abs/2510.15514)
 - **PKU** | [HIPPO: To Reason or to Fabricate](https://arxiv.org/abs/2606.29481)
-- **USC** | [Swap-Pair: One Worse Image Flips the Winner](https://arxiv.org/abs/2611.38264) (uses the released Pref-GRPO pairwise reward as a Flow-GRPO training baseline)
 
 
 
